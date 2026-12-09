@@ -186,6 +186,7 @@ jobs:
               -DENABLE_MINIAUDIO=ON     `
               -DENABLE_LTO=ON           `
               -DENABLE_STEAM=ON         `
+              -DCELESTIA_API_VERSION=261200 `
               -DSTEAMWORKS_SDK_ROOT="${{github.workspace}}/steamworks_sdk" `
               -DENABLE_SENTRY=ON        `
               -DSENTRY_DSN="${{ secrets.SENTRY_DSN }}" `
